@@ -1,54 +1,48 @@
-# Portable Insulin Cooler
+# 🧊 Portable Insulin Cooler
 
-### Making insulin storage more portable and practical.
+### Keeping insulin storage portable and practical.
 
-## About the Project
+A biomedical engineering project exploring a portable cooling solution for insulin storage and transportation.
 
-The Portable Insulin Cooler is a biomedical engineering project focused on exploring a portable solution for insulin storage.
+## 💡 The Idea
 
-The project addresses the importance of maintaining suitable storage conditions while making insulin transportation more convenient.
+Insulin users may need to carry their medication throughout the day.
 
-## Problem Statement
+But maintaining suitable storage conditions while travelling can be challenging.
 
-People who use insulin may need to carry it while travelling or going about their daily routines.
+This project explores a more portable and practical way to store insulin.
 
-Maintaining appropriate storage conditions outside the home can be challenging.
+## 🎯 Project Objective
 
-## Project Objective
+To explore a portable insulin cooling solution that supports convenient storage and transportation.
 
-To explore an innovative, portable insulin cooling solution that supports convenient insulin storage and transportation.
+## ⚙️ Design Focus
 
-## Key Areas
+- 🌡️ Temperature management
+- 🎒 Portability and convenience
+- 🩺 Medical device design
+- 💡 Healthcare innovation
+- 👤 User needs and usability
 
-- Portable medical device design.
-- Temperature management.
-- Biomedical engineering.
-- Healthcare accessibility.
-- Product innovation.
-
-## My Contribution
-
-Document your actual contribution to the project here, including design, research, engineering, testing and collaboration.
-
-## Recognition
+## 🏆 Recognition
 
 **2025 – Best Innovative Project**
 
 Recognized for the Portable Insulin Cooler project.
 
-## Key Learnings
+## 📚 Key Learnings
 
-- Applying biomedical engineering to real-world healthcare problems.
+- Applying biomedical engineering to real-world problems.
 - Understanding medical device design challenges.
-- Exploring practical healthcare innovation.
-- Thinking about usability and portability.
+- Thinking about usability, portability and healthcare needs.
+- Exploring practical solutions through engineering.
 
-## Project Status
+## 📌 Project Status
 
 **Academic Engineering Project**
 
-This repository documents the project, its design, development process and available supporting materials.
+This repository documents the project concept, design process and available supporting materials.
 
 ---
 
-*Engineering solutions around real human needs.*
+*Engineering solutions around real human needs.* 🧊
